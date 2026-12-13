@@ -6,11 +6,16 @@ import random
 
 #Define function with a default value
 def rolldie(sides = 6):
-    #generate a number inside the range 1 and sides + 1; and return
-    return random.randrange(1, sides + 1)
+    #generate a number inside the range 1 and sides + 1, twice
+    roll1 = random.randrange(1, sides + 1)
+    roll2 = random.randrange(1, sides + 1)
+    #create the summation of the two rolls, and convert to indicate which number is the total
+    total = "Total: " + str(roll1 + roll2)
+
+    return roll1, roll2, total
 
 #ask user
-question = input("is the die you are about to roll six sided? ").lower()
+question = input("Are the dice you are about to roll six sided? ").lower()
 
 #test user input
 if question == "yes":
