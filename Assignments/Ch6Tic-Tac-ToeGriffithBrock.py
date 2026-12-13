@@ -237,3 +237,5 @@ if debug:
     print("display board test: \n")
     display_board(test3)
     input("\n\nPress the enter key to exit.")
+
+
